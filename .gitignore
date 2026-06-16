@@ -1,0 +1,53 @@
+# ─── Dataset & Audio ───────────────────────────────────────────────
+data/raw/          # RAVDESS WAV files (~1,440 files, large binary)
+data/processed/    # Extracted .npy feature arrays
+data/
+
+# ─── Trained Models ────────────────────────────────────────────────
+models/best_model.h5
+models/final_model.h5
+models/scaler.pkl
+models/*.h5
+models/*.pkl
+
+# ─── Results & Plots ───────────────────────────────────────────────
+results/
+
+# ─── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ─── Virtual Environment ───────────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ─── Jupyter Notebooks ─────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── TensorFlow / Keras ────────────────────────────────────────────
+*.ckpt
+*.ckpt.*
+checkpoint
+logs/
+tensorboard_logs/
+
+# ─── OS & Editor ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# ─── Misc ──────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+
